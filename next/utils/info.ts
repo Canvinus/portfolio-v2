@@ -2,7 +2,7 @@ const me = {
   image:
     'https://ipfs.io/ipfs/bafybeiedloskfopzcn4fdeo2huyskf2hmosd6danh4ogbc2bdqihhd3qge/finish_andre.jpeg',
   summary: [
-    `I am a backend-focused engineer building scalable infrastructure in the Web3 space. My expertise lies in designing and optimizing backend systems that can handle high traffic and demanding workloads. From June 2024 to May 2026, I worked at BitMind building and optimizing AI infrastructure on the Bittensor blockchain. I have deep experience with NestJS, Express, fastapi, and various database technologies including RDBMS, MongoDB, and redis. I've developed systems across multiple blockchain ecosystems including EVM, Bittensor, and NEAR. My work focuses on creating robust, scalable solutions that power next-generation decentralized applications.`,
+    `I am a backend-focused engineer building scalable infrastructure in the Web3 space. My expertise lies in designing and optimizing backend systems that can handle high traffic and demanding workloads. At BitMind, I built and optimized AI infrastructure on the Bittensor blockchain. I have deep experience with NestJS, Express, fastapi, and various database technologies including RDBMS, MongoDB, and redis. I've developed systems across multiple blockchain ecosystems including EVM, Bittensor, and NEAR. My work focuses on creating robust, scalable solutions that power next-generation decentralized applications.`,
   ],
   workExperience: [
     {
