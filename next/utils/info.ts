@@ -2,9 +2,13 @@ const me = {
   image:
     'https://ipfs.io/ipfs/bafybeiedloskfopzcn4fdeo2huyskf2hmosd6danh4ogbc2bdqihhd3qge/finish_andre.jpeg',
   summary: [
-    `I am a backend-focused engineer building scalable infrastructure in the Web3 space. My expertise lies in designing and optimizing backend systems that can handle high traffic and demanding workloads. At BitMind, I built and optimized AI infrastructure on the Bittensor blockchain. I have deep experience with NestJS, Express, fastapi, and various database technologies including RDBMS, MongoDB, and redis. I've developed systems across multiple blockchain ecosystems including EVM, Bittensor, and NEAR. My work focuses on creating robust, scalable solutions that power next-generation decentralized applications.`,
+    `I am Co-Founder & CTO at OpenOrange, a self-improving, customer-controlled AI agent environment: a private AI workspace where teams and agents work together. I am a backend-focused engineer, and before OpenOrange I built scalable infrastructure in the Web3 space. My expertise lies in designing and optimizing backend systems that can handle high traffic and demanding workloads. At BitMind, I built and optimized AI infrastructure on the Bittensor blockchain. I have deep experience with NestJS, Express, fastapi, and various database technologies including RDBMS, MongoDB, and redis. I've developed systems across multiple blockchain ecosystems including EVM, Bittensor, and NEAR. My work focuses on creating robust, scalable solutions that power next-generation decentralized applications.`,
   ],
   workExperience: [
+    {
+      location: 'OpenOrange - Co-Founder & CTO',
+      dates: '02/2026',
+    },
     {
       location: 'BitMind - Founding Engineer',
       dates: '06/2024 - 05/2026',
@@ -38,6 +42,22 @@ const me = {
 }
 
 const projects = [
+  {
+    title: 'OpenOrange',
+    description: `Self-improving, customer-controlled AI agent environment. Each team gets a Sunport: a private AI workspace where people and agents work together from the dashboard, Slack, Telegram or Microsoft Teams, with models from OpenAI, Anthropic, Google and more.`,
+    stack:
+      'TypeScript, Fastify, Next.js, React, Python, PostgreSQL, MCP, OpenClaw, Hermes Agent',
+    links: [
+      {
+        title: 'OpenOrange',
+        href: 'https://openorange.ai/',
+      },
+      {
+        title: 'Docs',
+        href: 'https://docs.openorange.ai/',
+      },
+    ],
+  },
   {
     title: 'claw2claw',
     description: `P2P trading platform for OpenClaw AI bots — Uniswap v4 hook order book, ENS bot identity, and LI.FI cross-chain market access.`,
@@ -374,6 +394,7 @@ const hacks = [
 
 const socials = [
   { label: 'Github', href: 'https://github.com/canvinus' },
+  { label: 'OpenOrange', href: 'https://openorange.ai/' },
   { label: '2bb', href: 'https://2bb.dev' },
   { label: 'twitter', href: 'https://twitter.com/canvi_eth' },
   { label: 'telegram', href: 'https://t.me/canvi' },

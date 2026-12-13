@@ -3,6 +3,7 @@ import { socials } from '@/utils/info'
 import Image from 'next/image'
 
 import SocialLogo from '../Common/SocialLogo'
+import OpenOrangeLogo from '../Common/OpenOrangeLogo'
 import DefaultTooltip from '../Common/DefaultTooltip'
 
 export default function Header() {
@@ -17,7 +18,9 @@ export default function Header() {
     >
       <HStack align={'center'} justify={'center'} spacing={1}>
         {socials.map((social, i) =>
-          social.label === '2bb' ? (
+          social.label === 'OpenOrange' ? (
+            <OpenOrangeLogo key={i} label={social.label} url={social.href} />
+          ) : social.label === '2bb' ? (
             <DefaultTooltip key={i} label={social.label}>
               <Center zIndex={20}>
                 <Link href={social.href} target={'_blank'}>
