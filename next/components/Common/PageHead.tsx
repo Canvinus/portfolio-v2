@@ -6,10 +6,13 @@ export default function PageHead(props: { title: string }) {
       <title>{props.title}</title>
       <meta
         property="og:title"
-        content="Andrey Gruzdev - Web3 Developer"
+        content="Andrey Gruzdev - Co-Founder & CTO at OpenOrange"
         key="title"
       />
-      <meta name={'description'} content={'Andrey Gruzdev - Web3 Developer'} />
+      <meta
+        name={'description'}
+        content={'Andrey Gruzdev - Co-Founder & CTO at OpenOrange'}
+      />
     </Head>
   )
 }
